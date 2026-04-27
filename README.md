@@ -46,7 +46,7 @@ Work through the `TODO` comments in this order:
 
 1. `database.py` — implement `add_record`, `get_all_records`, `get_record`, `update_record`, `delete_record`. Use parameterized queries (`?` placeholders), not string formatting.
 2. `main.py` — wire each menu branch to the helpers you just wrote. Decide how the user enters data and how you display results.
-3. `tests/test_database.py` — add a test for each helper you implement. Run them with `python -m unittest`.
+3. `tests/test_database.py` — add a test for each helper you implement. Run them with `python -m unittest discover -s tests`.
 4. Adapt the schema in `init_db()` to your chosen domain (task tracker, bird log, recipe book, etc.) and document your design decisions in this README.
 
 ## Workflow
