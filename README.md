@@ -7,7 +7,7 @@ This starter goes hand-in-hand with the assignment instructions in [`crud_projec
 ## What you get
 
 ```
-cli-crud-starter/
+innovation_studio_crud_starter/
 ├── .gitignore          # ignores *.db, *.log, __pycache__/, .venv/, etc.
 ├── README.md           # this file
 ├── requirements.txt    # add third-party deps here
@@ -24,8 +24,8 @@ The structure, function signatures, docstrings, logging setup, and a sample test
 1. **Install Python 3.10 or newer.** SQLite ships with the standard library, so no database install is required.
 2. **Clone the repo and create a virtual environment:**
    ```bash
-   git clone https://github.com/Cortado-Group/cli-crud-starter.git
-   cd cli-crud-starter
+   git clone https://github.com/Cortado-Group/innovation_studio_crud_starter.git
+   cd innovation_studio_crud_starter
    python -m venv .venv
    source .venv/bin/activate    # macOS / Linux
    .venv\Scripts\activate       # Windows
